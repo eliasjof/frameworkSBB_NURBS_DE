@@ -7,18 +7,22 @@ This paper presents a unified framework for autonomous navigation of a self-bala
 ### Simulation
 
 #### Scenario 1
-![teste](videos/cenario_1.gif)  
-[Assista ao vídeo](videos/cenario_1.mp4)
+![teste](videos/scenario_1.gif)
+
+[Assista ao vídeo](videos/scenario_1.mp4)
 
 #### Scenario 2
-![teste](videos/cenario_2.gif)  
-[Assista ao vídeo](videos/cenario_2.mp4)
+![teste](videos/scenario_2.gif)  
+[Assista ao vídeo](videos/scenario_2.mp4)
 
 #### Scenario 3
-![teste](videos/cenario_3.gif)  
-[Assista ao vídeo](videos/cenario_3.mp4)
+![teste](videos/scenario_3.gif)  
+[Assista ao vídeo](videos/scenario_3.mp4)
 
 ### Real experiment
+
+![teste](videos/video_real_1.gif)  
+[Assista ao vídeo](videos/video_real_1.mp4)
 
 
 # Cite us
